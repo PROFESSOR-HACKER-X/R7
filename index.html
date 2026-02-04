@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pari Bypass Engine</title>
+    <style>
+        body { background: #0b0e14; color: #00d2ff; font-family: 'Segoe UI', sans-serif; text-align: center; padding-top: 100px; }
+        .container { background: #1c222d; padding: 40px; border-radius: 20px; display: inline-block; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        input { width: 300px; padding: 15px; border-radius: 10px; border: 1px solid #00d2ff; background: #0b0e14; color: white; }
+        button { padding: 15px 30px; background: #00d2ff; color: black; font-weight: bold; border: none; border-radius: 10px; cursor: pointer; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>PARI ENGINE v2.0</h1>
+        <input type="text" id="target" placeholder="Blocked Link Paste Karein...">
+        <br>
+        <button onclick="start()">Video Play</button>
+    </div>
+
+    <script>
+        function start() {
+            var link = document.getElementById('target').value;
+            if (link) {
+                // Vercel api route istemal kar raha hai
+                window.location.href = "/api/proxy?url=" + encodeURIComponent(link);
+            }
+        }
+    </script>
+</body>
+</html>
